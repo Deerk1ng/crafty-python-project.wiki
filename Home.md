@@ -2,8 +2,8 @@ Welcome to the crafty-python-project wiki!
 
 Directory
 
-DB Schema: [[schema]]
-Wireframes: [Crafty Wireframes](https://www.figma.com/design/KJSNr24LrrmgTqAXYnp6mN/Crafty?node-id=0-1&node-type=CANVAS&t=rkBA4lg6pL34HOuj-0)
-Feature List: [[Feature-List]]
-User Stories: [[User Stories]]
-Scrum Board: [Crafty Scrum Board](https://github.com/users/Deerk1ng/projects/3)
+* DB Schema: [[schema]]
+* Wireframes: [Crafty Wireframes](https://www.figma.com/design/KJSNr24LrrmgTqAXYnp6mN/Crafty?node-id=0-1&node-type=CANVAS&t=rkBA4lg6pL34HOuj-0)
+* Feature List: [[Feature-List]]
+* User Stories: [[User Stories]]
+* Scrum Board: [Crafty Scrum Board](https://github.com/users/Deerk1ng/projects/3)
