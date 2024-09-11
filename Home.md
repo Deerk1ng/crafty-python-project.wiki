@@ -8,3 +8,4 @@ Directory
 * User Stories: [[User-Stories]]
 * Scrum Board: [Crafty-Scrum-Board](https://github.com/users/Deerk1ng/projects/3)
 * Routes: [[Routes]]
+* Redux Store: [[Redux-Store]]
