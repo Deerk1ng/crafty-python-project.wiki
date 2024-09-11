@@ -1,1 +1,1 @@
-![redux store tree](https://github.com/user-attachments/assets/7df5c2eb-6399-40a2-b949-d841b1d2050c)
+![ReduxStoreTree](https://github.com/user-attachments/assets/b6881a69-2cf5-4c81-a4fc-60efc94bbe93)
