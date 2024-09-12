@@ -1,1 +1,128 @@
-![Python Project](https://github.com/user-attachments/assets/32d7986a-5515-4625-92fb-649a5ffd8dcd)
+
+![CraftyDBSchemaV2](https://github.com/user-attachments/assets/90c03ac0-5210-4705-98b6-5547e2d7c98e)
+
+
+Table users {
+  id integer pk unique
+  first_name string
+  last_name string
+  shop_name string
+  address string
+  email email
+  hashedPassword password
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table products {
+  id integer pk unique
+  ownerId integer
+  name string
+  price float
+  description string
+  category string
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table reviews {
+  id integer pk unique
+  userId integer
+  productOwnerId integer
+  productId integer
+  itemRating integer
+  shippingRating integer
+  description text
+  date date
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table shoppingCart {
+  id integer pk unique
+  userId integer
+  total decimal
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table cartItems {
+  id integer pk unique
+  cartId integer
+  productId integer
+  quantity integer
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table favorites {
+  id integer pk unique
+  userId integer
+  productId integer
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table orders {
+  id integer
+  userId integer
+  total decimal
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table orderItems {
+  id integer pk unique
+  orderId integer
+  productId integer
+  quantity integer
+  createdAt date
+  updatedAt date
+}
+
+Table reviewImages {
+  id integer pk unique
+  url string
+  preview boolean
+  reviewId integer
+  createdAt datetime
+  updatedAt datetime
+}
+
+Table productImages {
+  id integer pk unique
+  url string
+  preview boolean
+  productId integer
+  createdAt datetime
+  updatedAt datetime
+}
+
+
+Ref: "products"."ownerId" < "users"."id"
+
+Ref: "favorites"."userId" < "users"."id"
+
+Ref: "favorites"."productId" < "products"."id"
+
+Ref: "orderItems"."orderId" < "orders"."id"
+
+Ref: "orderItems"."productId" < "products"."id"
+
+Ref: "cartItems"."productId" < "products"."id"
+
+Ref: "cartItems"."cartId" < "shoppingCart"."id"
+
+Ref: "shoppingCart"."userId" < "users"."id"
+
+Ref: "orders"."userId" < "users"."id"
+
+Ref: "reviews"."userId" < "users"."id"
+
+Ref: "reviews"."productId" < "products"."id"
+
+Ref: "reviewImages"."reviewId" < "reviews"."id"
+
+Ref: "productImages"."productId" < "products"."id"
+
+Ref: "products"."ownerId" < "reviews"."productOwnerId"
