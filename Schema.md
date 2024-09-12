@@ -1,12 +1,13 @@
 
 ![CraftyDBSchemaV2](https://github.com/user-attachments/assets/90c03ac0-5210-4705-98b6-5547e2d7c98e)
 
+```
 
 Table users {
   id integer pk unique
-  first_name string
-  last_name string
-  shop_name string
+  firstName string
+  lastName string
+  shopName string
   address string
   email email
   hashedPassword password
@@ -126,3 +127,10 @@ Ref: "reviewImages"."reviewId" < "reviews"."id"
 Ref: "productImages"."productId" < "products"."id"
 
 Ref: "products"."ownerId" < "reviews"."productOwnerId"
+
+
+```
+
+
+
+
