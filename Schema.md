@@ -1,5 +1,5 @@
 
-![CraftyDBSchemaV2](https://github.com/user-attachments/assets/edd0d7b6-5e0e-463a-aad9-f9e6addc52c7)
+![CraftyDBSchemaV2](https://github.com/user-attachments/assets/bf186063-d570-4a40-88bc-19ceae6bc50e)
 
 
 ```
@@ -78,8 +78,8 @@ Table orderItems {
   orderId integer
   productId integer
   quantity integer
-  createdAt date
-  updatedAt date
+  createdAt datetime
+  updatedAt datetime
 }
 
 Table reviewImages {
