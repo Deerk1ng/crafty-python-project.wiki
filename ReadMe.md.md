@@ -33,11 +33,13 @@ This project was put together both backend and frontend by the three of us in th
 We also had two particularly nasty bugs in our code that set us back in our deadlines occasionally. Thankfully we were able to pair program as a team and look through our code using debugging tools and console logs to pinpoint where our code was going wrong as well as a little help from our instructor from time to time. The first bug ended up being a mistake in our destructuring of our Redux state. Because it was a nested object, rest (...) destructuring was still only creating a shallow clone. We fixed that by creating a structured clone of our redux state instead and then modifying that. Our second similar bug was a slight typo in one of our fetch requests where we had an extra backslash (/) at the end which was leading to a failed request. 
 
 ## Examples of Code
+### Product Details Images
 The following code is how we implemented the display of a products images. It takes an array of the images and sets one as the main image on display. If any of the other images are clicked, that image becomes the new image on display. This code felt clever in its implementation especially because none of us had ever worked with images in this way before
 
 ![image](https://github.com/user-attachments/assets/49cef475-f142-4994-9dae-b03daf506b31)
 ![image](https://github.com/user-attachments/assets/997e02fc-7e50-48bf-9472-4a4debae562e)
 
+### Create a Review
 Our create review thunk makes a fetch request to our backend route to add a review's details into the system and then uses that review's systems to both add functional date information to the response object as well as taking image data and adding it to the newly created review all in one go. The date information allowed us to easily implement a sorting system for the reviews so that new reviews always end up at the top of the reviews page. The image is an optional feature for any customers who want to send examples of what their received product looks like
 
 ![image](https://github.com/user-attachments/assets/7257b642-4cf9-41e5-a58d-885473ef79f1)
