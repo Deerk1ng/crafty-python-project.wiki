@@ -3,7 +3,7 @@ Welcome to the crafty-python-project wiki!
 Render URL: https://crafty-python-project.onrender.com/
 
 Directory
-
+* Read Me: [[ReadMe.md]]
 * DB Schema: [[Schema]]
 * Wireframes: [Crafty Wireframes](https://www.figma.com/design/KJSNr24LrrmgTqAXYnp6mN/Crafty?node-id=0-1&node-type=CANVAS&t=rkBA4lg6pL34HOuj-0)
 * Feature List: [[Feature-List]]
