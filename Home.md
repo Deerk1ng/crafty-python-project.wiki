@@ -1,6 +1,6 @@
 Welcome to the crafty-python-project wiki!
 
-Render URL: https://crafty-python-project-0req.onrender.com/
+Render URL: [Demo](https://crafty-reze.onrender.com/)
 
 Directory
 * Read Me: [[ReadMe.md]]
