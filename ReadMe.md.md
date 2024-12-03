@@ -1,7 +1,7 @@
 # Crafty
 This is a website prototype for our e-commerce website Crafty. Crafty is a website for users to sell and buy custom made clothing, accessories, and props with an emphasis on cosplay. The website features a number of ways to interact with products including a shopping cart, a review option, and a favorites list. Users are able to list any items they'd like to sell and those items will be immediately available for users to interact with.
 
-[Live Link](https://crafty-python-project-0req.onrender.com/)
+[Live Link](https://crafty-reze.onrender.com/)
 
 ## Technologies
 This website uses a combination of many languages, frameworks, and packages to create a working backend API and frontend website. Some of these technologies include
